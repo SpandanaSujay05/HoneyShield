@@ -1,0 +1,21 @@
+# Secret credentials — never upload this
+.env
+
+# Database file
+database/attacks.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node modules
+dashboard/node_modules/
+dashboard/dist/
+
+# Honeytoken generated files
+honeytokens/files/
+
+# OS files
+.DS_Store
+*.log
